@@ -1,0 +1,3 @@
+rtl/line_buffer_3x3.v
+rtl/sobel3x3_core.v
+rtl/sobel3x3.v
